@@ -1,5 +1,79 @@
 [
  {
+  "id": "DfPhfvFArde",
+  "url": "https://www.instagram.com/ev_service/p/DfPhfvFArde/",
+  "date": "2026-11-02",
+  "datetime": "2026-11-02 14:29",
+  "car": "Lexus LX700h",
+  "year": "2025",
+  "engine": "3.5T hybrid",
+  "stock_hp": 415.0,
+  "stock_nm": 650.0,
+  "stage_hp": 465.0,
+  "stage_nm": 760.0,
+  "delta_hp": 50.0,
+  "delta_nm": 110.0,
+  "pct_hp": 12.0,
+  "pct_nm": 16.9,
+  "features": "chip_tuning",
+  "stages": [
+   {
+    "label": "Stock",
+    "hp": 415.0,
+    "nm": 650.0
+   },
+   {
+    "label": "Stage1",
+    "hp": 465.0,
+    "nm": 760.0
+   }
+  ],
+  "quality": "full",
+  "likes": 138,
+  "comments": 10,
+  "media_image": "",
+  "media_video": "",
+  "caption": "Чип-тюнинг Lexus LX700h 3.5T-hybrid 2025 год. Два дня настройки по логам. Stock 415 лс 650 Нм → Stage1 465 лс 760 Нм (+50 лс +110 Нм) + установка контроллера охлаждения ВВБ.",
+  "local_image": ""
+ },
+ {
+  "id": "DeUGnJHArww",
+  "url": "https://www.instagram.com/ev_service/p/DeUGnJHArww/",
+  "date": "2026-10-10",
+  "datetime": "2026-10-10 13:33",
+  "car": "Toyota Tacoma 3.5 2GR-FKS + Magnuson",
+  "year": "2021",
+  "engine": "3.5 SC",
+  "stock_hp": 257.0,
+  "stock_nm": 378.0,
+  "stage_hp": 400.0,
+  "stage_nm": 473.0,
+  "delta_hp": 143.0,
+  "delta_nm": 95.0,
+  "pct_hp": 55.6,
+  "pct_nm": 25.1,
+  "features": "supercharger,chip_tuning",
+  "stages": [
+   {
+    "label": "Full stock",
+    "hp": 257.0,
+    "nm": 378.0
+   },
+   {
+    "label": "Magnuson supercharger + ev_service tuning",
+    "hp": 400.0,
+    "nm": 473.0
+   }
+  ],
+  "quality": "full",
+  "likes": 58,
+  "comments": 2,
+  "media_image": "",
+  "media_video": "",
+  "caption": "Продолжение проекта Toyota Tacoma 3.5 2GR-FKS 2021 + supercharger Magnuson: шкив большего диаметра, главная пара 4.3 вместо 3.9. Full stock 257 HP / 378 Nm → Supercharger + ev_service tuning 400 HP / 473 Nm. Boost 0.5–0.6 bar, форсунки сток.",
+  "local_image": ""
+ },
+ {
   "id": "Ddt3s6EgnRa",
   "url": "https://www.instagram.com/ev_service/p/Ddt3s6EgnRa/",
   "date": "2026-09-26",
