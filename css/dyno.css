@@ -26,7 +26,7 @@
 .dyno__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
 .dyno-card{min-width:0;background:var(--panel);border:1px solid var(--line-2);border-radius:12px;overflow:hidden}
 .dyno-card__preview{display:block;position:relative;background:var(--bg-2)}
-.dyno-card__image{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:var(--bg-2)}
+.dyno-card__image{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--bg-2)}
 .dyno-card__open{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:10px 20px;font-size:14px;font-weight:700;color:var(--text);border-block:1px solid var(--line)}
 .dyno-card__preview:hover .dyno-card__open{color:var(--cyan)}
 .dyno-card__preview:focus-visible{outline-offset:-4px!important}
