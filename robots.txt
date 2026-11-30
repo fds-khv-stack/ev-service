@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /artifacts/
+
+Sitemap: https://fds-khv-stack.github.io/ev-service/sitemap.xml
