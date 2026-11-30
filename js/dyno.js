@@ -27,6 +27,7 @@
   const full = r => number(r.stock_hp) && number(r.stage_hp);
   const date = r => /^\d{4}-\d{2}-\d{2}$/.test(r.date || '') ? `<time datetime="${r.date}">${r.date.split('-').reverse().join('.')}</time>` : '';
   const link = r => /^https:\/\/(www\.)?instagram\.com\//.test(r.url || '') ? esc(r.url) : '';
+  const thumb = r => localImage(r) ? localImage(r).replace('Img/dyno/', 'Img/dyno/thumbs/') : '';
   const localImage = r => typeof images[r.id] === 'string' && /^Img\/dyno\/[\w.\-]+\.webp$/.test(images[r.id]) ? images[r.id] : '';
   const gain = r => number(r.delta_hp) ? r.delta_hp : full(r) ? r.stage_hp - r.stock_hp : -Infinity;
   let records = [], images = {}, filtered = [], limit = 12, maxPct = 1, animated = false;
@@ -121,7 +122,7 @@
   function card(r) {
     const name = carName(r), url = link(r);
     const image = localImage(r);
-    const media = image ? `<a class="dyno-card__preview" href="${esc(image)}" data-dyno-open="${esc(r.id)}" aria-label="Открыть замер: ${esc(name)}"><img class="dyno-card__image" src="${esc(image)}" alt="${esc(name)} — фотография из публикации EV Service" width="640" height="480" loading="lazy" decoding="async"><span class="dyno-card__open">Смотреть замер</span></a>` : '';
+    const media = image ? `<a class="dyno-card__preview" href="${esc(image)}" data-dyno-open="${esc(r.id)}" aria-label="Открыть замер: ${esc(name)}"><img class="dyno-card__image" src="${esc(thumb(r))}" alt="${esc(name)} — фотография из публикации EV Service" width="640" height="480" loading="lazy" decoding="async"><span class="dyno-card__open">Смотреть замер</span></a>` : '';
     const pct = full(r) && r.stock_hp > 0 ? (number(r.pct_hp) ? r.pct_hp : (r.stage_hp-r.stock_hp)/r.stock_hp*100) : null;
     let result = '';
     if (full(r) && number(pct)) {
